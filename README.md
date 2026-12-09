@@ -24,7 +24,7 @@ I build AI systems that ship: LLM applications, RAG pipelines and agents, plus t
 | [**mini-agent-harness**](https://github.com/lingesh0/mini-agent-harness) | A framework-free Python agent harness: the plan → tool → observe loop, built from scratch |
 | **job-search-mcp** *(in progress)* | An MCP server over my job-tracker spreadsheet, so Claude can query and update applications |
 
-### 🚀 Selected work
+###  Selected work
 
 | Project | What it does | Built with |
 |---|---|---|
