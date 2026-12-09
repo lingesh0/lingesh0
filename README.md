@@ -1,29 +1,28 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Lingesh T, AI Developer. Building LLM apps, RAG pipelines and agents." />
+<img src="assets/hero.svg" width="100%" alt="Lingesh T, AI Engineer. LLM apps, RAG and AI agents." />
 
-<a href="https://lingesh.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-lingesh.vercel.app-3B82F6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A1628" alt="Portfolio" /></a>
+<a href="https://lingesh.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-lingesh.vercel.app-FF7A1A?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A1628" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/lingesh-t-a879b5249/"><img src="https://img.shields.io/badge/LinkedIn-Lingesh_T-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A1628" alt="LinkedIn" /></a>
-<a href="mailto:lingesh3241@gmail.com"><img src="https://img.shields.io/badge/Email-lingesh3241@gmail.com-14B8A6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A1628" alt="Email" /></a>
+<a href="mailto:lingesh3241@gmail.com"><img src="https://img.shields.io/badge/Email-lingesh3241@gmail.com-FF3D5A?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A1628" alt="Email" /></a>
 
 <br /><br />
 
-<img src="assets/about.svg" width="100%" alt="Experience: AI Developer at Home Ideas Technologies; AI and ML Engineer at Xeve Tech Solutions; LLM research at C-DAC. Education: B.E. AI and ML, Sri Krishna College of Technology, 2022 to 2026." />
+<img src="assets/about.svg" width="100%" alt="About. Experience: AI Developer at Home Ideas Technologies since March 2026; AI and ML Engineer at Xeve Tech Solutions since August 2025; Project Intern at C-DAC, May to June 2025. Education: B.E. AI and ML, Sri Krishna College of Technology, CGPA 8.08. Certifications: NPTEL, Cisco, Anthropic. TSROA Appreciation Award." />
 
 <br /><br />
 
-<img src="assets/projects.svg" width="100%" alt="Projects. Building in public: mini-agent-harness, job-search-mcp. Selected work: Resolve AI, ReplyReady, DeepVitals, Helmet Violation Detection, ReviewShield, Mark2GPA." />
+<img src="assets/projects.svg" width="100%" alt="Projects. Building in public: mini-agent-harness, job-search-mcp. Selected work: Resolve AI, ReplyReady, AI Agent Workflows, DeepVitals, Helmet Violation Detection, ReviewShield." />
 
-<a href="https://github.com/lingesh0/mini-agent-harness"><img src="https://img.shields.io/badge/mini--agent--harness-code-14B8A6?style=flat-square&logo=github&labelColor=0A1628" alt="mini-agent-harness" /></a>
+<a href="https://github.com/lingesh0/mini-agent-harness"><img src="https://img.shields.io/badge/mini--agent--harness-code-FF7A1A?style=flat-square&logo=github&labelColor=0A1628" alt="mini-agent-harness" /></a>
 <a href="https://resolve-ai-two.vercel.app/"><img src="https://img.shields.io/badge/Resolve_AI-live-3B82F6?style=flat-square&logo=vercel&labelColor=0A1628" alt="Resolve AI" /></a>
-<a href="https://replyready.vercel.app/"><img src="https://img.shields.io/badge/ReplyReady-live-8B5CF6?style=flat-square&logo=vercel&labelColor=0A1628" alt="ReplyReady" /></a>
-<a href="https://github.com/lingesh0/DeepVitals"><img src="https://img.shields.io/badge/DeepVitals-code-14B8A6?style=flat-square&logo=github&labelColor=0A1628" alt="DeepVitals" /></a>
-<a href="https://github.com/lingesh0/helmet-violation-prediction"><img src="https://img.shields.io/badge/Helmet_Violation_Detection-code-0EA5E9?style=flat-square&logo=github&labelColor=0A1628" alt="Helmet Violation Detection" /></a>
-<a href="https://mark2gpa.vercel.app/"><img src="https://img.shields.io/badge/Mark2GPA-live-F59E0B?style=flat-square&logo=vercel&labelColor=0A1628" alt="Mark2GPA" /></a>
+<a href="https://replyready.vercel.app/"><img src="https://img.shields.io/badge/ReplyReady-live-FF7A1A?style=flat-square&logo=vercel&labelColor=0A1628" alt="ReplyReady" /></a>
+<a href="https://github.com/lingesh0/DeepVitals"><img src="https://img.shields.io/badge/DeepVitals-code-8B5CF6?style=flat-square&logo=github&labelColor=0A1628" alt="DeepVitals" /></a>
+<a href="https://github.com/lingesh0/helmet-violation-prediction"><img src="https://img.shields.io/badge/Helmet_Violation_Detection-code-FF3D5A?style=flat-square&logo=github&labelColor=0A1628" alt="Helmet Violation Detection" /></a>
 
 <br /><br />
 
-<img src="assets/stack.svg" width="100%" alt="Tech stack orbiting a Python core. AI and LLM: PyTorch, TensorFlow, Hugging Face, LangChain, RAG, agents and MCP, OpenCV, scikit-learn. Build and ship: FastAPI, Node.js, React, Next.js, PostgreSQL, MongoDB, AWS, Docker, n8n, Vercel." />
+<img src="assets/stack.svg" width="100%" alt="Tech stack orbiting a Python core. AI and LLM: LangChain, Hugging Face, PyTorch, TensorFlow, RAG, agents and MCP, Ollama, Gemini API, OpenCV, scikit-learn. Backend, frontend and cloud: FastAPI, Node.js, React, Next.js, TypeScript, PostgreSQL, MongoDB, AWS, Docker, Jenkins, n8n, Vercel." />
 
 <br /><br />
 
@@ -32,8 +31,6 @@
 <img src="./profile-summary-card-output/prussian/2-most-commit-language.svg" width="49%" alt="Most used languages" />
 
 <br /><br />
-
-<img src="https://img.shields.io/badge/Claude_Academy-Building_with_the_Claude_API-8B5CF6?style=for-the-badge&labelColor=0A1628" alt="Claude Academy: Building with the Claude API" />
 
 <sub>Open to collaborating on applied AI and LLM tooling. Posting daily on <a href="https://www.linkedin.com/in/lingesh-t-a879b5249/">LinkedIn</a>.</sub>
 
